@@ -35,7 +35,7 @@ againButton.addEventListener("click", () => {
 });
 
 whatsappButton.addEventListener("click", () => {
-  const message = "¡Hola! Gracias por la invitación para compartir la celebración del Día de la Virgen de Caacupé. 💙🙏";
+  const message = "¡Hola! Gracias por la invitación para compartir la celebración del Día de la Virgen de Caacupé cuenta con Nuestra Asistencia. 💙🙏" ;
   if (!WHATSAPP_NUMBER) {
     alert("Para activar este botón, abrí script.js y completá WHATSAPP_NUMBER con tu número de WhatsApp (con código de país, sin espacios).");
     return;
