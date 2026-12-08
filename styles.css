@@ -88,3 +88,23 @@ footer { padding: 20px 0 0; color: #7892a8; font-family: 'Playfair Display',seri
   .detail { justify-content: flex-start; padding-left: 25px; }
   .card { padding-top: 32px; padding-bottom: 29px; }
 }
+
+.mary-art {
+  width: 100%;
+  max-width: 280px;
+  height: 320px;
+  margin: 25px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.virgen-foto {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  border-radius: 20px;
+}
